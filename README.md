@@ -48,7 +48,7 @@
 </p>
 
 <p align="center">
-  Hey! I'm <b>Puramshetty Manideep</b>, a third-year <b>B.Tech Computer Science and Engineering student specializing in Generative AI (CSE-GAI)</b> at Aurora Deemed to be University, Telangana, India.
+  Hey! I'm <b>Puramshetty Manideep</b>, a Second-year <b>B.Tech Computer Science and Engineering student specializing in Generative AI (CSE-GAI)</b> at Aurora Deemed to be University, Telangana, India.
   <br /><br />
   I am passionate about technology and programming. I enjoy learning new technologies, solving problems, and improving my technical skills through practical projects. My interests include Artificial Intelligence, Machine Learning, Generative AI, and Software Development.
 </p>
