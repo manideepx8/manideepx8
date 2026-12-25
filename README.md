@@ -71,7 +71,7 @@
 <tr>
 <td width="50%" align="center" style="padding: 14px;">
   <h4>🎓 Education</h4>
-  <p><b>Aurora Deemed to be University</b><br /><sub>B.Tech CSE (GAI) - 3rd Year</sub></p>
+  <p><b>Aurora Deemed to be University</b><br /><sub>B.Tech CSE (GAI) - 2nd Year</sub></p>
 </td>
 <td width="50%" align="center" style="padding: 14px;">
   <h4>🌱 Current Interests</h4>
